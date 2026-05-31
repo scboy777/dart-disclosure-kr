@@ -1,0 +1,6 @@
+opendartreader
+pandas
+regex
+requests
+lxml
+openpyxl
